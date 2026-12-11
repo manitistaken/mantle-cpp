@@ -197,3 +197,8 @@ creation time and are compared by content.
 
 If you use this code or these results, please cite this repository (details in [`CITATION.cff`](CITATION.cff))
 and the paper (preprint: <https://engrxiv.org/preprint/view/6532>).
+
+## Contact
+
+Questions, bug reports and collaboration: open an issue on GitHub, or email Manit Agarwal
+(manit.agarwal21@gmail.com).

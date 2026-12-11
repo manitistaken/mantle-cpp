@@ -1,0 +1,56 @@
+{
+ "twin": {
+  "mesh": "twin_towers_clean.ply",
+  "extent_m": [
+   68.102783203125,
+   57.89053726196289,
+   152.4470977783203
+  ],
+  "surface_area_m2": 41546.008949810086
+ },
+ "concave": {
+  "mesh": "concave_building_clean.ply",
+  "extent_m": [
+   89.18629455566406,
+   33.401641845703125,
+   173.14470636844635
+  ],
+  "surface_area_m2": 43989.899933149536
+ },
+ "easy": {
+  "mesh": "easy_building_clean.ply",
+  "extent_m": [
+   28.569595336914062,
+   28.569602012634277,
+   169.0982437133789
+  ],
+  "surface_area_m2": 18404.714622549065
+ },
+ "mushroom": {
+  "mesh": "mushroom_building_clean.ply",
+  "extent_m": [
+   100.34019470214844,
+   39.19339179992676,
+   172.20310175418854
+  ],
+  "surface_area_m2": 53298.49865573266
+ },
+ "elevator": {
+  "mesh": "elevator_building_clean.ply",
+  "extent_m": [
+   67.67115783691406,
+   36.3835563659668,
+   147.2907634973526
+  ],
+  "surface_area_m2": 39542.14504560907
+ },
+ "inside_out": {
+  "mesh": "inside_out_building_clean.ply",
+  "extent_m": [
+   56.0670166015625,
+   56.067020416259766,
+   182.28981745243073
+  ],
+  "surface_area_m2": 38236.87783109261
+ }
+}

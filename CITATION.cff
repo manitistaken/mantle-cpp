@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite it as below."
+title: "MANTLE: geometry-aware moving-viewpoint coverage path planning"
+type: software
+license: MIT
+authors:
+  - family-names: Agarwal
+    given-names: Manit
+version: "1.0.0"
+date-released: "2026-12-11"
+repository-code: "https://github.com/manitistaken/mantle-cpp"
+url: "https://engrxiv.org/preprint/view/6532"
+keywords:
+  - coverage path planning
+  - inspection planning
+  - UAV
+  - high-rise buildings
+  - viewpoint planning

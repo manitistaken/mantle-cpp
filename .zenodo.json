@@ -1,0 +1,26 @@
+{
+  "title": "MANTLE: geometry-aware moving-viewpoint coverage path planning",
+  "upload_type": "software",
+  "description": "Code and stored results for MANTLE, a geometry-aware moving-viewpoint method for coverage path planning of drone inspections of high-rise buildings, described in the preprint https://engrxiv.org/preprint/view/6532. Rebuilds every table and number of the paper and five of its seven figures from the stored results, and checks them byte for byte against the stored copies. The building models are not included (Sketchfab Free Standard licence); instructions to obtain and rebuild them are in meshes/README.md.",
+  "creators": [
+    {
+      "name": "Agarwal, Manit"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "inspection planning",
+    "coverage path planning",
+    "UAV",
+    "high-rise buildings",
+    "viewpoint planning"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://engrxiv.org/preprint/view/6532",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

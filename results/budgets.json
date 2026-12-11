@@ -1,0 +1,137 @@
+{
+ "rule": "smallest rung of the five-shell plain greedy ladder (6.36 m x 0.8..1.2, step 5, refined model) reaching T% of the observable surface (CLAUDE.md section 3)",
+ "budgets": {
+  "twin": {
+   "90": {
+    "budget": 385,
+    "greedy_observable_pct": 90.0199027825621,
+    "greedy_total_pct": 86.42903077629765
+   },
+   "95": {
+    "budget": 485,
+    "greedy_observable_pct": 95.03195927584491,
+    "greedy_total_pct": 91.242994947175
+   },
+   "98": {
+    "budget": 610,
+    "greedy_observable_pct": 98.04991005473265,
+    "greedy_total_pct": 94.15709692237023
+   },
+   "99": {
+    "budget": 690,
+    "greedy_observable_pct": 99.03356680828261,
+    "greedy_total_pct": 95.12540192926045
+   }
+  },
+  "concave": {
+   "90": {
+    "budget": 390,
+    "greedy_observable_pct": 90.22845633199658,
+    "greedy_total_pct": 86.28594235341073
+   },
+   "95": {
+    "budget": 485,
+    "greedy_observable_pct": 95.04255203324321,
+    "greedy_total_pct": 90.89142242351676
+   },
+   "98": {
+    "budget": 605,
+    "greedy_observable_pct": 98.02754541000563,
+    "greedy_total_pct": 93.74598712409114
+   },
+   "99": {
+    "budget": 680,
+    "greedy_observable_pct": 99.03645502549493,
+    "greedy_total_pct": 94.71428323528902
+   }
+  },
+  "easy": {
+   "90": {
+    "budget": 180,
+    "greedy_observable_pct": 90.4598490048044,
+    "greedy_total_pct": 87.4657818332642
+   },
+   "95": {
+    "budget": 230,
+    "greedy_observable_pct": 95.00686341798216,
+    "greedy_total_pct": 91.86229780174202
+   },
+   "98": {
+    "budget": 295,
+    "greedy_observable_pct": 98.13400823610158,
+    "greedy_total_pct": 94.88593944421402
+   },
+   "99": {
+    "budget": 330,
+    "greedy_observable_pct": 99.06056966369252,
+    "greedy_total_pct": 95.78183326420573
+   }
+  },
+  "mushroom": {
+   "90": {
+    "budget": 505,
+    "greedy_observable_pct": 90.12589521296646,
+    "greedy_total_pct": 85.62610102977614
+   },
+   "95": {
+    "budget": 640,
+    "greedy_observable_pct": 95.03807010931021,
+    "greedy_total_pct": 90.31093796995174
+   },
+   "98": {
+    "budget": 800,
+    "greedy_observable_pct": 98.04598567659254,
+    "greedy_total_pct": 93.18399908337034
+   },
+   "99": {
+    "budget": 905,
+    "greedy_observable_pct": 99.01997738409348,
+    "greedy_total_pct": 94.1392990647513
+   }
+  },
+  "elevator": {
+   "90": {
+    "budget": 340,
+    "greedy_observable_pct": 90.12089157536835,
+    "greedy_total_pct": 82.89575289575289
+   },
+   "95": {
+    "budget": 435,
+    "greedy_observable_pct": 95.13285480418084,
+    "greedy_total_pct": 87.5057915057915
+   },
+   "98": {
+    "budget": 545,
+    "greedy_observable_pct": 98.02082021575788,
+    "greedy_total_pct": 90.16602316602317
+   },
+   "99": {
+    "budget": 620,
+    "greedy_observable_pct": 99.01145951391513,
+    "greedy_total_pct": 91.07915057915058
+   }
+  },
+  "inside_out": {
+   "90": {
+    "budget": 355,
+    "greedy_observable_pct": 90.27362809793006,
+    "greedy_total_pct": 83.8450788580555
+   },
+   "95": {
+    "budget": 450,
+    "greedy_observable_pct": 95.1249919394708,
+    "greedy_total_pct": 88.35096825713715
+   },
+   "98": {
+    "budget": 555,
+    "greedy_observable_pct": 98.0052877071556,
+    "greedy_total_pct": 91.02615292473547
+   },
+   "99": {
+    "budget": 625,
+    "greedy_observable_pct": 99.04133439374073,
+    "greedy_total_pct": 91.98842084248354
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+# conda env create -f environment.yml && conda activate mantle
+# The versions are those the paper's figures were made with; other versions give the same numbers
+# but may change figure files at the byte level.
+name: mantle
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy=1.26.4
+  - scipy=1.17.1
+  - matplotlib=3.10.8
+  - pillow=12.2.0
+  - pip
+  - pip:
+      - open3d==0.19.0
+      - python-docx==1.2.0

@@ -1,0 +1,10 @@
+# Everything the scripts write (rebuilt by reproduce.py)
+rebuilt/
+
+# The building meshes and their point samples may not be redistributed (meshes/README.md)
+meshes/*.ply
+meshes/*.obj
+meshes/cache/
+
+__pycache__/
+*.pyc

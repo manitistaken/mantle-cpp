@@ -1,0 +1,7 @@
+# Text files are stored with LF line endings; reproduce.py compares them ignoring line endings.
+* text=auto
+*.pdf binary
+*.png binary
+*.tif binary
+*.npz binary
+*.docx binary

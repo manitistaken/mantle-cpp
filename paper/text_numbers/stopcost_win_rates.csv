@@ -1,0 +1,13 @@
+Comparison,c = 0 m,c = 2 m,c = 4 m,c = 6 m,c = 8 m,c = 10 m,c = 12 m,c = 15 m,c = 20 m
+MANTLE (θr = 0) vs single-shell,100,100,100,100,100,100,100,100,100
+MANTLE (θr = 0) vs five-shell,100,100,100,100,100,100,96,96,92
+MANTLE (θr = 0) vs path-aware 0.5,79,100,100,100,100,100,100,100,100
+MANTLE (θr = 0) vs path-aware 0.5 trimmed,75,100,100,100,100,100,100,100,100
+MANTLE (θr = 0) vs path-aware 1.0,83,100,100,100,100,100,100,100,100
+MANTLE (θr = 0) vs path-aware 1.0 trimmed,79,100,100,100,100,100,100,100,100
+MANTLE (θr = 0.5) vs single-shell,100,100,100,100,100,100,100,100,96
+MANTLE (θr = 0.5) vs five-shell,100,100,100,100,100,100,100,92,88
+MANTLE (θr = 0.5) vs path-aware 0.5,100,100,100,100,100,100,100,100,100
+MANTLE (θr = 0.5) vs path-aware 0.5 trimmed,100,100,100,100,100,100,100,100,100
+MANTLE (θr = 0.5) vs path-aware 1.0,92,100,100,100,100,100,100,100,100
+MANTLE (θr = 0.5) vs path-aware 1.0 trimmed,92,100,100,100,100,100,100,100,100

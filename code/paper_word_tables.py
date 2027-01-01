@@ -535,39 +535,70 @@ def write_docx(spec, target):
 
 # Table 1: the manuscript's layout. Rows from paper_tables.py (T1_instances.csv); the Features
 # column holds each building's render (render_buildings.py), at the manuscript's size.
-TABLE1_WIDTHS_TWIPS = (1271, 1149, 2130, 1693, 2541)
+TABLE1_WIDTHS_TWIPS = (1600, 1500, 2500, 1600, 1826)
 TABLE1_IMAGE_CM = (1.517, 2.0)
 TABLE1_NOTE = ('The six building models are taken from the "Skyscrapers pack" by assetfactory on Sketchfab '
                "(Free Standard licence, accessed August 2025).")
 
 
+def element(tag, **attributes):
+    """A Word XML element, e.g. element("w:tcW", w=1600, type="dxa")."""
+    e = OxmlElement(tag)
+    for name, value in attributes.items():
+        e.set(qn(f"w:{name}"), str(value))
+    return e
+
+
+def table1_cell(cell, width, edges, align):
+    """Width, horizontal rules and paragraph layout of one cell of Table 1."""
+    properties = cell._tc.get_or_add_tcPr()
+    for child in list(properties):
+        properties.remove(child)
+    properties.append(element("w:tcW", w=width, type="dxa"))
+    if edges:
+        borders = element("w:tcBorders")
+        for edge, size in edges:
+            borders.append(element(f"w:{edge}", val="single", sz=size, space=0, color="000000"))
+        properties.append(borders)
+    properties.append(element("w:vAlign", val="center"))
+    layout = cell.paragraphs[0]._p.get_or_add_pPr()
+    for child in list(layout):
+        layout.remove(child)
+    layout.append(element("w:keepNext"))
+    layout.append(element("w:spacing", before=40, after=40, line=240, lineRule="auto"))
+    layout.append(element("w:jc", val=align))
+
+
 def write_table1(target):
+    """Table 1 with the building pictures: horizontal rules only, as in Tables 2-5."""
     with open(TABLES / "T1_instances.csv", newline="", encoding="utf-8") as f:
         header, *rows = list(csv.reader(f))
     doc = new_document()
     add_caption(doc, "Table 1: Building instances used for evaluation")
     t = doc.add_table(rows=1 + len(rows), cols=len(header))
-    t.style = doc.styles["Table Grid"]
-    t.alignment = WD_TABLE_ALIGNMENT.CENTER
-    t.autofit = False
-    for j, twips in enumerate(TABLE1_WIDTHS_TWIPS):
-        for c in t.columns[j].cells:
-            c.width = Cm(twips / 1440 * 2.54)
-    for j, label in enumerate(header):
-        add_runs(t.cell(0, j).paragraphs[0], label, FONT_PT, bold=True)
+    properties = t._tbl.tblPr
+    for child in list(properties):
+        properties.remove(child)
+    properties.append(element("w:tblW", w=sum(TABLE1_WIDTHS_TWIPS), type="dxa"))
+    properties.append(element("w:jc", val="center"))
+    properties.append(element("w:tblLayout", type="fixed"))
+    properties.append(element("w:tblLook", val="04A0"))
+    for column, width in zip(t._tbl.tblGrid.findall(qn("w:gridCol")), TABLE1_WIDTHS_TWIPS):
+        column.set(qn("w:w"), str(width))
     features = header.index("Features")
-    for i, row in enumerate(rows, 1):
+    for i, row in enumerate([header, *rows]):
+        row_properties = element("w:trPr")
+        row_properties.append(element("w:cantSplit"))
+        t.rows[i]._tr.insert(0, row_properties)
+        edges = [("top", 8), ("bottom", 4)] if i == 0 else [("bottom", 8)] if i == len(rows) else []
         for j, value in enumerate(row):
-            paragraph = t.cell(i, j).paragraphs[0]
-            if j == features:
-                paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
-                paragraph.add_run().add_picture(str(RENDERS / Path(value).name), width=Cm(TABLE1_IMAGE_CM[0]),
-                                                height=Cm(TABLE1_IMAGE_CM[1]))
+            cell = t.cell(i, j)
+            table1_cell(cell, TABLE1_WIDTHS_TWIPS[j], edges, "left" if j == 0 else "center")
+            if i and j == features:
+                cell.paragraphs[0].add_run().add_picture(str(RENDERS / Path(value).name), width=Cm(TABLE1_IMAGE_CM[0]),
+                                                         height=Cm(TABLE1_IMAGE_CM[1]))
             else:
-                add_runs(paragraph, value, FONT_PT)
-    for r in t.rows:
-        for c in r.cells:
-            c.vertical_alignment = WD_ALIGN_VERTICAL.CENTER
+                add_runs(cell.paragraphs[0], value, FONT_PT, bold=i == 0)
     add_block(doc, TABLE1_NOTE, 8).paragraph_format.space_before = Pt(3)
     doc.save(target)
     print(f"wrote {target}")

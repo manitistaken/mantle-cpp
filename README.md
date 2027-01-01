@@ -196,7 +196,8 @@ creation time and are compared by content.
 
 ## Citation
 
-If you use this code or these results, please cite this repository (details in [`CITATION.cff`](CITATION.cff))
+If you use this code or these results, please cite this repository (archived on Zenodo:
+<https://doi.org/10.5281/zenodo.25865083>; details in [`CITATION.cff`](CITATION.cff))
 and the paper (preprint: <https://engrxiv.org/preprint/view/6532>).
 
 ## Contact

@@ -200,6 +200,10 @@ If you use this code or these results, please cite this repository (archived on 
 <https://doi.org/10.5281/zenodo.25865083>; details in [`CITATION.cff`](CITATION.cff))
 and the paper (preprint: <https://engrxiv.org/preprint/view/6532>).
 
+## Funding
+
+The authors acknowledge the financial support received from IIT Delhi and the University of Exeter under the Joint Seed Money Funding Scheme (MFIRP), with Project No. MI03082.
+
 ## Contact
 
 Questions, bug reports and collaboration: open an issue on GitHub, or email Manit Agarwal

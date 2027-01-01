@@ -282,8 +282,8 @@ def master_spec(cells):
         rows.append(("group", label.replace("θ =", "θ_{p} ="),
                      [("∆ path", across(lambda c: delta(c[key]["path"]))),
                       ("∆ stop", across(lambda c: delta(c[key]["stop"])))]))
-    return {"caption": "Table 2: Comparison of the method against the three greedy baselines",
-            "note": ("Δ path is the percentage difference in absolute path length of the method against the "
+    return {"caption": "Table 2: Comparison of MANTLE against the three greedy baselines",
+            "note": ("Δ path is the percentage difference in absolute path length of MANTLE against the "
                      "baselines. Δ stop is the percentage final difference in path if a per-viewpoint stopping cost "
                      f"of c = {STOP_COST_M:.0f} m is added to all viewpoints. Negative values indicate MANTLE’s "
                      "path is shorter."),

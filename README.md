@@ -1,7 +1,8 @@
 # MANTLE: geometry-aware moving-viewpoint coverage path planning
 
-Code and stored results for MANTLE. The method and its results are described in the paper, available as a
-preprint: <https://engrxiv.org/preprint/view/6532>.
+Code and stored results for MANTLE. The code in this repository was written by Manit Agarwal. The method is
+the joint work of all the authors of the paper, which is available as a preprint:
+<https://engrxiv.org/preprint/view/6532>.
 
 MANTLE plans where a drone should stop to photograph a building's façades and in which order to
 visit those stops. It places a fixed number of camera viewpoints around the building and moves each one
